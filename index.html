@@ -1,0 +1,7 @@
+---
+---
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Meditation lessons</title>
+<link rel="stylesheet" href="{{ '/assets/lesson.css' | relative_url }}">
+<h2>Meditation lessons</h2>
+{% for lesson in site.pages %}{% if lesson.layout == 'lesson' %}<p><a href="{{ lesson.url | relative_url }}">{{ lesson.title | escape }} · {{ lesson.subtitle | escape }}</a></p>{% endif %}{% endfor %}
+</html>

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Edit meditation lessons</title>
+<link rel="cms-config-url" type="text/yaml" href="/meditation-lessons/admin/config.yml">
+</head><body><script type="module">
+import CMS, {registerHtmlEditor} from '/assets/vendor/sveltia/sveltia-cms.js';
+registerHtmlEditor(CMS, {
+ stylesheets: ['/meditation-lessons/assets/lesson.css'],
+ wrapper: '<article>{content}</article>',
+ extraCss: 'body {max-width:none;padding:0} .hte-page {max-width:748px;margin:auto;padding:16px}'
+});
+CMS.init();
+</script></body></html>

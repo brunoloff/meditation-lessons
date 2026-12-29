@@ -1,0 +1,45 @@
+backend:
+  name: github
+  repo: brunoloff/meditation-lessons
+  branch: main
+  auth_methods:
+  - token
+site_url: https://brunoloff.github.io/meditation-lessons
+display_url: https://brunoloff.github.io/meditation-lessons
+media_folder: assets/uploads
+public_folder: /meditation-lessons/assets/uploads
+collections:
+- name: lessons
+  label: Lessons
+  folder: pages
+  create: true
+  delete: false
+  extension: html
+  format: yaml-frontmatter
+  preview_path: '{{permalink}}'
+  fields:
+  - name: layout
+    label: Layout
+    widget: hidden
+    default: lesson
+  - name: permalink
+    label: Address
+    widget: string
+    pattern:
+    - ^/[a-zA-Z0-9_-]+[.]html$
+    - Use /name.html
+  - name: title
+    label: Title
+    widget: string
+  - name: subtitle
+    label: Subtitle
+    widget: string
+  - name: practice
+    label: Practice
+    widget: html-editor
+  - name: signs
+    label: Four signs
+    widget: html-editor
+  - name: alertness
+    label: Alertness
+    widget: html-editor
