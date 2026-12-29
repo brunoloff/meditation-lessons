@@ -16,7 +16,7 @@ collections:
   delete: false
   extension: html
   format: yaml-frontmatter
-  preview_path: '{{permalink}}'
+  preview_path: '/meditation-lessons{{permalink}}'
   fields:
   - name: layout
     label: Layout
