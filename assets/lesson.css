@@ -21,3 +21,22 @@ p{margin:.44em 0 0}
 aside{padding:1em 0;font-style:italic}
 @media(max-width:540px){button{font-size:.92em}h3{font-size:1.33em}li{padding-left:1.85em}li:before{font-size:1.4em;top:.77em}i{font-size:1.14em}h2{font-size:1.52em}}
 @media print{nav{display:none}section[hidden]{display:block}section+section{break-before:page}body{font-size:13pt;padding:0}}
+
+.edit-link {
+  position: fixed;
+  right: calc(16px + env(safe-area-inset-right, 0px));
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  color: #555;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px #0001;
+}
+.edit-link[hidden] { display: none; }
+.edit-link:hover { color: #111; background: #f5f5f5; }
+@media print { .edit-link { display: none; } }

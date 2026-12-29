@@ -1,0 +1,16 @@
+{% assign slug = page.path | split: '/' | last | remove: '.html' %}
+{% assign label = 'Edit lessons' %}
+{% if page.layout == 'lesson' %}{% assign label = 'Edit this page' %}{% endif %}
+<a class="edit-link" hidden aria-label="{{ label }}" title="{{ label }}"
+   href="{{ '/admin/' | relative_url }}#/collections/lessons{% if page.layout == 'lesson' %}/entries/{{ slug | uri_escape }}{% endif %}">
+  <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m16 3 5 5M4 20l4-1L21 6a2.1 2.1 0 0 0-3-3L5 16l-1 4Z"/></svg>
+</a>
+<script>
+(() => {
+  const edit = document.querySelector('.edit-link');
+  const update = () => { edit.hidden = window.scrollY > 1; };
+  update();
+  window.addEventListener('scroll', update, {passive: true});
+  window.addEventListener('pageshow', update);
+})();
+</script>

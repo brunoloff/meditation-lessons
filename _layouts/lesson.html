@@ -2,6 +2,7 @@
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title | escape }} · {{ page.subtitle | escape }}</title>
 <link rel="stylesheet" href="{{ '/assets/lesson.css' | relative_url }}">
+{% include edit.html %}
 <header><h1>{{ page.title | escape }}</h1><i>{{ page.subtitle | escape }}</i></header>
 <nav role="tablist" aria-label="Practice guide">
 <button role="tab" id="a" aria-controls="practice" aria-selected="true">Practice</button>
